@@ -2,7 +2,7 @@
 // Updated 4 December 2026.
 
 const carlowResults = [
-    { date: "2026-11-12", team1: "Team Steele", team2: "Team Lindsay", shots1: 5, shots2: 9, ends1: 2, ends2: 6 },
+    { date: "2026-11-12", team1: "Team Steele", team2: "Team Lindsay", shots1: 5, shots2: 9, ends1: 2, ends2: 5 },
     { date: "2026-11-12", team1: "Team A McCorkell", team2: "Team McKay", shots1: 5, shots2: 7, ends1: 3, ends2: 4 },
     { date: "2026-11-19", team1: "Team Marr", team2: "Team J McCorkell", shots1: 5, shots2: 7, ends1: 3, ends2: 4 },
     { date: "2026-11-19", team1: "Team Steele", team2: "Team A McCorkell", shots1: 11, shots2: 1, ends1: 6, ends2: 1 },
